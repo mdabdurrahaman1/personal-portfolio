@@ -1,0 +1,8 @@
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #020c1b; /* আপনার স্ক্রিনশটের ডার্ক থিম অনুযায়ী */
+}
